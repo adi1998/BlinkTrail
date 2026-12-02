@@ -16,6 +16,7 @@ tcli.exe
 
 # ignore unpacked package contents
 /data/zerp-More_Dash_Boons
+/data/720p/zerp-More_Dash_Boons
 
 # ignore PSD files
 *.psd
