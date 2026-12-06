@@ -80,10 +80,12 @@ gods.CreateBoon({
         {
             {
                 FunctionName = _PLUGIN.guid .. "." .. "CheckNoExistingBlinkBoons",
-                FunctionArgs = {
-                    Except = "PoseidonBlinkTrailBoon"
-                }
+                FunctionArgs = {}
             },
+            {
+                Path = {"CurrentRun", "Hero", "TraitDictionary"},
+                HasNone = {"ChronosAspect"}
+            }
         },
         SetupFunction =
 		{

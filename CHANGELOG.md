@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Block blink boons from appearing when Chronos is equipped.
+
 ## [1.6.5] - 2026-12-06
 
 - Add low res (720p) texture pacakge.
