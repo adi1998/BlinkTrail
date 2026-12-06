@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.6.6] - 2026-12-06
+
 - Block blink boons from appearing when Chronos is equipped.
 
 ## [1.6.5] - 2026-12-06
@@ -89,7 +91,8 @@
 
 - First version of the mod!
 
-[unreleased]: https://github.com/adi1998/BlinkTrail/compare/1.6.5...HEAD
+[unreleased]: https://github.com/adi1998/BlinkTrail/compare/1.6.6...HEAD
+[1.6.6]: https://github.com/adi1998/BlinkTrail/compare/1.6.5...1.6.6
 [1.6.5]: https://github.com/adi1998/BlinkTrail/compare/1.6.4...1.6.5
 [1.6.4]: https://github.com/adi1998/BlinkTrail/compare/1.6.3...1.6.4
 [1.6.3]: https://github.com/adi1998/BlinkTrail/compare/1.6.2...1.6.3
