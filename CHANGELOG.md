@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Add low res (720p) texture pacakge.
+- Fix Nemesis's Apollo sprint boon not activating blink boon requirements.
+
 ## [1.6.4] - 2026-11-25
 
 - Fix Zeus blink triggering on-hit effects on Melinoe with Zeus x Heph duo.

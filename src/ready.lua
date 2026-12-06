@@ -28,6 +28,8 @@ mod.SprintBoons = {
     "PoseidonSprintBoon",
     "AphroditeSprintBoon",
     "HephaestusSprintBoon",
+    -- MelinoeCallsForAid
+    "NemesisApolloSprintBoon",
 }
 
 game.OverwriteTableKeys( game.ProjectileData, {
