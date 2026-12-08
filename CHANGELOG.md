@@ -4,12 +4,12 @@
 
 ## [1.6.6] - 2026-12-06
 
-- Block blink boons from appearing when Chronos is equipped.
+- Block blink boons from appearing when Chronos from the MelinoeCallsForAid is equipped.
 
 ## [1.6.5] - 2026-12-06
 
 - Add low res (720p) texture pacakge.
-- Fix Nemesis's Apollo sprint boon not activating blink boon requirements.
+- Fix Nemesis's Apollo sprint boon (MelinoeCallsForAid) not activating blink boon requirements.
 
 ## [1.6.4] - 2026-11-25
 
