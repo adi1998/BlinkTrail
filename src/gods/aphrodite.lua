@@ -11,7 +11,7 @@ gods.CreateBoon({
     requirements = { OneOf = mod.SprintBoons },
     BlockStacking = false,
     displayName = "Flutter Blink",
-    description = "Fires large arrows along targets mades by your dash trail.",
+    description = "Fires large arrows along targets made by your dash trail.",
     StatLines = {
         "SupportFireDamageDisplay2",
         "BlinkTrailReserveManaStatDisplay2",
