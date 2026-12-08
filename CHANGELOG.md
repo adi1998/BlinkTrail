@@ -4,7 +4,7 @@
 
 ## [1.6.6] - 2026-12-06
 
-- Block blink boons from appearing when Chronos from the MelinoeCallsForAid is equipped.
+- Block blink boons from appearing when Chronos from the MelinoeCallsForAid mod is equipped.
 
 ## [1.6.5] - 2026-12-06
 
